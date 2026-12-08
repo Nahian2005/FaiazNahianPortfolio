@@ -1,0 +1,253 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+
+nav{
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(187, 194, 180);
+
+}
+
+.logo{
+
+    width:100px;
+
+}
+
+li{
+
+    list-style: none;
+}
+
+li:hover{
+
+    color:blue;
+    cursor: pointer;
+}
+
+.menu-container{
+
+    display:flex;
+    gap:15px;
+
+}
+
+.banner-img{
+
+    width:350px;
+
+
+}
+
+.banner-container{
+
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    margin:auto;
+    
+   
+}
+
+.banner-left{
+
+    width:400px;
+    line-height: 2;
+
+}
+.banner-right{
+
+    margin-top: 60px;
+}
+.btn{
+
+    padding:15px 30px;
+    border:none;
+    color:rgb(78, 130, 146);
+    cursor:pointer;
+}
+
+.hire-btn{
+    background-color: rgb(147, 226, 73);
+}
+
+.project-btn{
+
+    background-color: rgb(207, 104, 194);
+}
+
+.title{
+
+    font-size: 45px;
+}
+
+.service-container{
+
+    margin-top: 30px;
+}
+
+.service-title{
+
+    margin-top: 30px;
+    font-size: 50px;
+    text-align: center;
+}
+
+
+.service-card{
+
+    width:320px;
+    height:400px;
+    box-shadow: 4px 4px 8px steelblue;
+    border-radius: 7px;
+    text-align: center ;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.service-img{
+    width:100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-card-btn{
+
+    padding:15px 25px;
+    background-color: rgb(139, 146, 133);
+    border:none;
+    font-size: 18px;
+    color:white;
+    margin-top: auto;
+ 
+
+}
+
+.service-description{
+
+    margin:10px;
+    flex-grow: 1;
+}
+
+.services{
+
+    display: flex;
+    justify-content: center;
+    gap:150px;
+    margin-top: 60px;
+}
+
+a{
+    text-decoration: none;
+    color:whitesmoke;
+}
+
+.contact-us{
+
+    padding: 50px; 
+    box-shadow: 4px 4px 8px blueviolet;
+    margin:auto ;
+    width: 500px;
+    text-align: center;
+    margin-top: 50px;
+
+}
+.input-box{
+    padding: 15px;
+    width:50%;
+    margin-top:10px;
+}
+
+.message{
+    width:40%;
+    height: 100px;
+    margin-top: 15px;
+}
+.submit-btn{
+
+    width: 25%;
+    padding: 15px;
+    background-color: slateblue;
+    color: azure;
+    border:none;
+    margin-top:20px;
+    text-align: center;
+}
+
+.footer{
+
+    background: rgb(47, 49, 45);
+    color: white;
+    padding: 50px 8% 0;
+    margin-top: 80px;
+
+}
+
+.social-icons {
+    margin:auto;
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    background: #303030;
+    color: white;
+    border-radius: 50%;
+  
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #7161d5;
+    transform: translateY(-5px);
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer-bottom p {
+    color: #999;
+    font-size: 14px;
+}
+
+@media only screen and (min-width:400px) and (max-width:767px){
+
+    body{
+
+        background-color: aqua;
+    }
+
+   .services{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   }
+}
+
+@media only screen and (min-width:768px) and (max-width:992px){
+
+    body{
+
+        background-color: cornsilk;
+    }
+}
